@@ -1,12 +1,22 @@
 {
   "creator_handle": "#dwbspringfield",
-  "generated_at": "2026-11-30T04:24:38.172119+00:00",
+  "generated_at": "2026-11-30T04:53:05.914629+00:00",
   "digital_products_dir": "C:\\Users\\Glenn Harlow\\PassiveIncomeHub\\02_digital_products",
-  "pod_ready_count": 3,
+  "pod_ready_count": 13,
   "pod_files": [
     "01_create_daily.png",
+    "01_typo_create_daily.png",
     "02_own_your_words.png",
-    "03_dwbspringfield_edition.png"
+    "02_typo_own_your_words.png",
+    "03_dwbspringfield_edition.png",
+    "03_typo_built_from_scratch.png",
+    "04_typo_quiet_grind.png",
+    "05_typo_write_the_future.png",
+    "06_badge_midnight_studio.png",
+    "07_badge_ozarks_crafted.png",
+    "08_badge_independent_creator.png",
+    "09_badge_night_shift_club.png",
+    "10_badge_dwbspringfield_seal.png"
   ],
   "obs_target": "ws://localhost:4455"
 }
