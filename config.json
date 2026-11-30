@@ -1,0 +1,11 @@
+{
+  "creator_handle": "#dwbspringfield",
+  "streams_enabled": [2, 3, 9],
+  "free_apis_and_tools": {
+    "github_rest_api": "https://api.github.com",
+    "pexels_free_media_api": "https://api.pexels.com/v1/",
+    "unsplash_free_media_api": "https://api.unsplash.com/",
+    "zenquotes_free_api": "https://zenquotes.io/api/quotes",
+    "obs_websocket_default": "ws://localhost:4455"
+  }
+}
