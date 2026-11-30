@@ -1,0 +1,12 @@
+{
+  "creator_handle": "#dwbspringfield",
+  "generated_at": "2026-11-30T04:24:38.172119+00:00",
+  "digital_products_dir": "C:\\Users\\Glenn Harlow\\PassiveIncomeHub\\02_digital_products",
+  "pod_ready_count": 3,
+  "pod_files": [
+    "01_create_daily.png",
+    "02_own_your_words.png",
+    "03_dwbspringfield_edition.png"
+  ],
+  "obs_target": "ws://localhost:4455"
+}
