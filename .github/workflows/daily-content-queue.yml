@@ -1,0 +1,37 @@
+name: Daily Content Queue Sync
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (12:00 AM CST / 01:00 AM CDT)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-content-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run daily quote & content queue script
+        run: node scripts/queue_content.js
+
+      - name: Commit and push updated queue if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 09_faceless_media/content_queue.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update daily content queue for #dwbspringfield"
+            git push
+          else
+            echo "No changes to 09_faceless_media/content_queue.json; skipping commit."
+          fi
